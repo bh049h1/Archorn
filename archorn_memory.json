@@ -1,0 +1,69 @@
+{
+  "preferences": {},
+  "chat_history": [
+    {
+      "user": "Britt",
+      "message": "Should I use WebSockets or polling for live price data?"
+    },
+    {
+      "user": "ARCHORN",
+      "message": "Sorry, both LLMs are unavailable."
+    },
+    {
+      "user": "Britt",
+      "message": "Should I use WebSockets or polling for live price data?"
+    },
+    {
+      "user": "ARCHORN",
+      "message": "Sorry, both LLMs are unavailable."
+    },
+    {
+      "user": "Britt",
+      "message": "hello"
+    },
+    {
+      "user": "ARCHORN",
+      "message": "Sorry, both LLMs are unavailable."
+    },
+    {
+      "user": "Britt",
+      "message": "Hello ARCHORN, what can you do?"
+    },
+    {
+      "user": "ARCHORN",
+      "message": "Sorry, both LLMs are unavailable."
+    },
+    {
+      "user": "Britt",
+      "message": "test"
+    },
+    {
+      "user": "ARCHORN",
+      "message": "Sorry, both LLMs are unavailable."
+    },
+    {
+      "user": "user",
+      "message": ""
+    },
+    {
+      "user": "ARCHORN",
+      "message": "Sorry, both LLMs are unavailable."
+    },
+    {
+      "user": "user",
+      "message": ""
+    },
+    {
+      "user": "ARCHORN",
+      "message": "Sorry, both LLMs are unavailable."
+    },
+    {
+      "user": "user",
+      "message": ""
+    },
+    {
+      "user": "ARCHORN",
+      "message": "Sorry, both LLMs are unavailable."
+    }
+  ]
+}
